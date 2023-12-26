@@ -1,4 +1,4 @@
-## Requirements
+## Packages in .conda environment VSCode
 
 Package                    Version
 -------------------------- ------------
