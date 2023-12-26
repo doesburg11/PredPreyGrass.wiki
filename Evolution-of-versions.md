@@ -1,12 +1,15 @@
 
 [v0] 
+
 a Moore neighborhood with additional parameter moore_neighborhood = False
 as default
 
 [v1]
+
 parameres xb, yb for changing the size of the center non inhabitable white square
 
 [v2] 
+
 simplify the code
 
 -removed manual policy
