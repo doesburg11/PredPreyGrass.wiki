@@ -1,4 +1,4 @@
-Cannot very likely use the standard procedure to remove agents from self.agents array.
+Not able to use the standard PettingZoo procedure to remove agents from 'self.agents' array.
 Knights-Archer-Zombies environment documentation states:
 "This environment allows agents to spawn and die, so it requires using SuperSuit’s Black Death wrapper,
  which provides blank observations to dead agents rather than removing them from the environment."
