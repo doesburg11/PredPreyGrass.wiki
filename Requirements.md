@@ -1,4 +1,4 @@
-## Packages in .conda environment VSCode
+## Packages in .conda (Python 3.11.5) environment VSCode
 
 Package                    Version
 
