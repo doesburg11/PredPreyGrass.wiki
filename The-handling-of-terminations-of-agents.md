@@ -5,6 +5,8 @@ Knights-Archer-Zombies environment documentation states:
 
  Possible workaround. Maintain the self.agents array from creation onwards
  At death:
+
  -remove the agent from the agent layer, so other agents cannot observe the
  dead agents.
+
  -Change all relevant values to zero
