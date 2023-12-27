@@ -7,5 +7,5 @@ editor used: Visual Studio Code 1.85.1
 4. Choose intepreter: Python 3.11.5
 5. Open New Terminal
 5. $pip install -r requirements.txt
-6. $conda activate /home/doesburg/python/PredPreyGrass/.conda
+6.
 
