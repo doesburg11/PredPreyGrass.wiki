@@ -9,6 +9,7 @@ editor used: Visual Studio Code 1.85.1
 4. Choose interpreter: Python 3.11.5
 5. Open New Terminal
 5. $pip install -r requirements.txt
-6. IF: "libGL error: failed to load driver: swrast" DO: $conda install -c conda-forge gcc=12.1.0
-7. IF: "swig error" DO: $sudo apt install swig
+6. IF: "[swig error](error: command 'swig' failed: No such file or directory)" DO: $sudo apt install swig (in outside VS Code Terminal)
+7. Run 
+7. IF: "libGL error: failed to load driver: swrast" DO: $conda install -c conda-forge gcc=12.1.0
 
