@@ -1,4 +1,4 @@
-### original Readme deleted PredPreyMesa repository
+### original Readme deletedMovingPreyMesa repository
 
 # Predator-Prey Model
 
