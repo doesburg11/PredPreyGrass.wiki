@@ -12,6 +12,5 @@ editor used: Visual Studio Code 1.85.1
 6. IF: "[swig error](error: command 'swig' failed: No such file or directory)" DO: '$sudo apt install swig' (in outside VS Code Terminal) and reinstall requirements.txt
 7. IF "ERROR: Failed building wheel for box2d-py" DO: '$conda install swig' in VS COde terminal
 8. OR: pip install ufal.pybox2d
-7. Run Without Debugging
-8. IF: "libGL error: failed to load driver: swrast" DO: $conda install -c conda-forge gcc=12.1.0
+9. IF: "libGL error: failed to load driver: swrast" DO: $conda install -c conda-forge gcc=12.1.0
 
