@@ -363,3 +363,34 @@ its existing from
 
 -implement energy loss per predator
 -implement starvation predator
+
+[v34]
+
+-implement bar chart which tracks energy levels per agent/type of agent
+
+-death of Predator (and Prey) by starvation (implement minimum energy levels
+
+-tried A2C with 4 predators and 8 prey, but it did not learn well
+
+[v35]
+
+-implement self.grass_position_dict and self.prey_instance_in_grid_location_dict for more 
+
+efficient removal of grass and prey
+
+-stop when all prey are eaten OR all predators are dead [HAS HUGE 
+
+IMPACT ON LEARNING]
+
+[v36]
+
+-integrate draw functions in render function
+
+-integrate position dicts 
+
+[v37]
+
+-remove as much as possible from AgentLayer class
+
+-change n_predator etc to n_initial_predator etc, to use in reset
+
