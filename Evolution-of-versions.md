@@ -394,3 +394,10 @@ IMPACT ON LEARNING]
 
 -change n_predator etc to n_initial_predator etc, to use in reset
 
+[v38]
+
+-removed agent_layer class
+
+[v39]
+
+-remove flatten = false in observation space
