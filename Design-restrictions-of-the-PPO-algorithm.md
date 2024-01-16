@@ -5,7 +5,7 @@
 4. The number of agents must remain equal
 
  
-#### workarounds:
+#### Workarounds:
 ad 1. Implement an overall max_observation_range and a specific (smaller) observation range per agent by zero-ing all non-observable cells. Do mind that setting the max_observation_range unneededly high will result in unneeded computing time loss.
  
 ad 2. Implement an overall maximum observation space. In this case a specific observation channel can have a value high at max(n_predators,n_prey,n_max)
