@@ -2,6 +2,7 @@
 1. All Observation ranges must be equal
 2. All Observation spaces must be equal
 3. All action spaces must be equal
+4. The number of agents must remain equal
 
  
 #### workarounds:
