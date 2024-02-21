@@ -1,8 +1,22 @@
 ### Restrictions for design of the environment 
+In reinforcement learning, the environment and the agent interact through a well-defined interface, which typically includes methods for the agent to take actions and receive observations, rewards, and termination signals from the environment.
+
 1. All Observation ranges must be equal
 2. All Observation spaces must be equal
 3. All action spaces must be equal
 4. The number of agents must remain equal
+5. In the case of environments following the OpenAI Gym interface, which is a common standard, the `step` method is used to advance the environment's state. The `step` method takes an action as input and returns four values: the new observation (state), the reward, a boolean indicating whether the episode has ended, and additional info. The order of these return values is fixed, so the agent knows that the second value is the reward.
+
+Here's a simplified example:
+
+```python
+observation, reward, done, info = env.step(action)
+```
+
+In this line of code, `reward` is the reward for the action taken. The variable name doesn't matter; what matters is the position of the returned value in the tuple.
+
+So, the PPO algorithm (or any reinforcement learning algorithm) doesn't need to know the variable name in the environment that represents the reward. It just needs to know the structure of the data returned by the environment's `step` method.
+ 
 
  
 #### Workarounds:
