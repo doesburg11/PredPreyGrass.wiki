@@ -1,5 +1,6 @@
 ### Restrictions and workarounds for design of the environment 
 In reinforcement learning, the environment and the agent interact through a well-defined interface, which typically includes methods for the agent to take actions and receive observations, rewards, and termination signals from the environment.
+#### Restrictions
 
 1. All Observation ranges must be equal
 2. All Observation spaces must be equal
@@ -19,7 +20,7 @@ So, the PPO algorithm (or any reinforcement learning algorithm) doesn't need to 
  
 
  
-#### Workarounds:
+#### Workarounds
 ad 1. Implement an overall max_observation_range and a specific (smaller) observation range per agent by zero-ing all non-observable cells. Do mind that setting the max_observation_range unneededly high will result in unneeded computing time loss.
  
 ad 2. Implement an overall maximum observation space. In this case a specific observation channel can have a value high at max(n_predators,n_prey,n_max)
