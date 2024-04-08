@@ -28,3 +28,17 @@ ad 2. Implement an overall maximum observation space. In this case a specific ob
 ad 3. Implement an overall (maximal) action_range and (heavily) penalize actions which are usually prohibited. Do Mind that setting the action_range unneededly high will result in unneeded computing time loss.
 
 ad 4. At ```reset``` a fixed number of agents is initialized and remains constant in the AEC. However they are Active ("alive") or in Inactive ("dead" or not "born" yet), which is checked at the beginning of the ```step``` function. Inactive agents do not change at ```step```.
+
+
+Not able to use the standard PettingZoo procedure to remove agents from 'self.agents' array.
+Knights-Archer-Zombies environment documentation states:
+"This environment allows agents to spawn and die, so it requires using SuperSuit’s Black Death wrapper,
+ which provides blank observations to dead agents rather than removing them from the environment."
+
+ Possible workaround. Maintain the self.agents array from creation onwards and implement "alive" boolean.
+ At death:
+
+ -remove the agent from the agent layer, so other agents cannot observe the
+ dead agents.
+
+ -Change all relevant values to zero
