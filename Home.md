@@ -1,4 +1,4 @@
-### Restrictions for design of the environment 
+### Restrictions and workarounds for design of the environment 
 In reinforcement learning, the environment and the agent interact through a well-defined interface, which typically includes methods for the agent to take actions and receive observations, rewards, and termination signals from the environment.
 
 1. All Observation ranges must be equal
