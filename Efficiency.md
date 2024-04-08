@@ -18,7 +18,7 @@
             gs[x, y] += 1
         return gs
 ```
-iterates over all elements while in a single step only two elements change in case of a move an only one in case of a removal or addition of an agent. Therefor this method is replaced inline by:
+iterates over all elements while in a single step only two elements change in case of a move an only one in case of a removal or addition of an agent. Therefore this method is replaced inline by:
 ```self.model_state[agent_type_nr,agent_instance.position[0],agent_instance.position[1]] -= 1 # removal from cell```
 and
 ```self.model_state[agent_type_nr,agent_instance.position[0],agent_instance.position[1]] += 1 # addition to cell```
