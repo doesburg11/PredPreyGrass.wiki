@@ -1,8 +1,11 @@
 Environment:
 predpreygrass_create_agents
 
-If energy prey > E:
-create offspring 
+If energy prey > treshold:
+create prey offspring at a random spot which is not occupied by prey 
+
+TODO: position prey offspring in the nearest non-prey cell to the parent?
+
 
 Environment:
 predpreygrass_energy_rewards
