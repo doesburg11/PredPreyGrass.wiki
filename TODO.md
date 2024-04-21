@@ -19,4 +19,5 @@ are the incentives for the agent to act in a certain way.
 #### Long Term:
 1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py
 2. Create starter Notebook or Colab 
+3. Badges in readme
 
