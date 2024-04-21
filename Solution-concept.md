@@ -5,13 +5,9 @@ we will see in later chapters). However, if the agents have differing rewards, t
 definition of a solution concept becomes more complicated"
 MARL book p.61
 
-Obviously, the agents in the Predator-Prey-Grass environment have different rewards so the solution concept becomes more complicated.
+Obviously, the agents in the Predator-Prey-Grass environment have different rewards so the solution concept becomes more complicated. In search for a suitable solution concept, note that the model aims to be descriptive. In the context of game theory and economics, a "solution concept" provides a method for predicting the outcome of a strategic situation, like a game or a model, based on certain assumptions or criteria. When discussing descriptive models, which aim to represent and predict real-world behaviors rather than prescribing optimal behaviors, certain solution concepts align better than others due to their realistic alignment with observed decisions.
 
 According to chatGPT useful solution concept in a descriptive model such as the Predator-Prey-Grass environment can be:
-
-In the context of game theory and economics, a "solution concept" provides a method for predicting the outcome of a strategic situation, like a game or a model, based on certain assumptions or criteria. When discussing descriptive models, which aim to accurately represent and predict real-world behaviors rather than prescribing optimal behaviors, certain solution concepts align better than others due to their realistic alignment with observed decisions.
-
-Here are some of the solution concepts that are particularly useful in descriptive models:
 
 1. **Nash Equilibrium**: This is perhaps the most well-known solution concept in game theory. A Nash Equilibrium occurs when no player can do better by unilaterally changing their strategy, given the strategies of all other players remain constant. While often considered a normative concept (suggesting how players should play), it can also be descriptive if players in real scenarios are observed to behave according to Nash Equilibrium strategies. This can be particularly relevant in well-understood or repetitive settings where players learn the optimal responses over time.
 
