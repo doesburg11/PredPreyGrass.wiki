@@ -15,6 +15,8 @@ position prey offspring in the nearest non-prey cell to the parent? IN PROGRESS
 If energy predator > treshold:
 create predator offspring at a random spot which is not occupied by another predator
 
+Introduce penalty for dying prey?
+
 Environment:
 predpreygrass_energy_rewards
 
