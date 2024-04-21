@@ -17,5 +17,5 @@ predpreygrass_energy_rewards
 Separate energy and rewards: energy is the physical state of the agent, whereas rewards 
 are the incentives for the agent to act in a certain way.
 #### Long Term:
-1. Construct an easy out-of-the-box running example: python 
+1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py
 
