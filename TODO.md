@@ -5,7 +5,7 @@ predpreygrass_create_agents
 ~~If energy prey > treshold:
 create prey offspring at a random spot which is not occupied by prey~~ PASSED
 
-TODO: position prey offspring in the nearest non-prey cell to the parent?
+TODO: position prey offspring in the nearest non-prey cell to the parent? IN PROGRESS
 
 
 Environment:
