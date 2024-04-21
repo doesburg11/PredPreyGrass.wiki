@@ -2,7 +2,7 @@
 Environment:
 predpreygrass_create_agents
 
-Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing. Perhaps evaluate the two versions.
+Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing. Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. Graphically get rid of the agents with energy = 0?
 
 
 
