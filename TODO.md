@@ -2,6 +2,10 @@
 Environment:
 predpreygrass_create_agents
 
+Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing. Perhaps evaluate the two versions.
+
+
+
 ~~If energy prey > treshold:
 create prey offspring at a random spot which is not occupied by prey~~ PASSED
 
