@@ -1,14 +1,17 @@
 ### Design restrictions and workarounds for the environment and the PPO algorithm 
+
+This Wiki is merely a notebook from the author, rather than the "ultimate truth". Suggestions, remarks and corrections by raising an Issue are more than welcome!
+
 In reinforcement learning, the environment and the agent interact through a well-defined interface, which typically includes methods for the agent to take actions and receive observations, rewards, and termination signals from the environment.
 
 #### Restrictions for Multi Agent Reinforcement Learning and the PPO Algorithm
 
 1. All Observation ranges must be equal [?]
 2. All Observation spaces must be equal [?]
-3. All action spaces must be equal
+3. All action spaces must be equal [?]
 4. The number of agents must remain equal [?]
 
-In the case of environments following the Farama Gymnasium (successor OpenAI Gym) interface, which is a common standard, the `step` method is used to advance the environment's state. The `step` method takes an action as input and returns four values: the new observation (state), the reward, a boolean indicating whether an agent has terminated, a boolean when the episode was truncated, and additional info. **The order of these return values is fixed, so the agent knows that the second value is the reward**.
+In the case of environments following the Farama Gymnasium interface, which is a common standard, the `step` method is used to advance the environment's state. The `step` method takes an action as input and returns four values: the new observation (state), the reward, a boolean indicating whether an agent has terminated, a boolean when the episode was truncated, and additional info. **The order of these return values is fixed, so the agent knows that the second value is the reward**.
 
 Here's a simplified example:
 
