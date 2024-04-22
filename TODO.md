@@ -2,20 +2,21 @@
 Environment:
 predpreygrass_create_agents
 
-Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing. Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. Graphically get rid of the agents with energy = 0?
+0. ~~If energy prey > treshold:
+create prey offspring at a random spot which is not occupied by prey~~ STATUS: PASSED
 
+1. Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. STATUS: ON HOLD; seems ok by me
 
+2. Graphically get rid of the agents with energy = 0? To scale up visualization.
 
-~~If energy prey > treshold:
-create prey offspring at a random spot which is not occupied by prey~~ PASSED
+3. position prey offspring in the nearest non-prey cell to the parent? STATUS: ON HOLD, no immediate use
 
-position prey offspring in the nearest non-prey cell to the parent? IN PROGRESS
-
-
-If energy predator > treshold:
+4. If energy predator > treshold:
 create predator offspring at a random spot which is not occupied by another predator
 
-Introduce penalty for dying prey?
+5. Introduce penalty for dying prey? The baseline simulation finds that Prey are not very clever in escaping Predators.
+Maybe they need more incentive.
+
 
 Environment:
 predpreygrass_energy_rewards
