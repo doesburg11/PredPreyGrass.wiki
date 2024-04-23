@@ -25,7 +25,7 @@ Separate energy and rewards, they probably should not be the same: energy is the
 are the incentives for the agent to act in a certain way. Maybe it is something like: the "map is not the territory". Rewards is the "map" and energy is the "territory" (real world) 
 
 #### Long Term:
-1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py
+1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py, or a pre-trained program.
 2. Create starter Notebook or Colab 
 3. Badges in readme
 
