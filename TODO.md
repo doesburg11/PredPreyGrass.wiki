@@ -5,7 +5,7 @@ predpreygrass_create_agents
 0. ~~If energy prey > treshold:
 create prey offspring at a random spot which is not occupied by prey~~ STATUS: PASSED
 
-1. Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. STATUS: ON HOLD; seems ok by me
+1. Since reusing "dead" agents is probably flawed according to chatGPT, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. STATUS: ON HOLD; seems ok by me; tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards.
 
 2. Graphically get rid of the agents with energy = 0? To scale up visualization.
 
