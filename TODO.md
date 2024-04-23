@@ -15,14 +15,15 @@ create prey offspring at a random spot which is not occupied by prey~~ STATUS: P
 create predator offspring at a random spot which is not occupied by another predator
 
 5. Introduce penalty for dying prey? The baseline simulation finds that Prey are not very clever in escaping Predators.
-Maybe they need more incentive.
+Maybe they need more incentive. 
 
 
 Environment:
 predpreygrass_energy_rewards
 
-Separate energy and rewards: energy is the physical state of the agent, whereas rewards 
-are the incentives for the agent to act in a certain way.
+Separate energy and rewards, they probably should not be the same: energy is the physical state of the agent, whereas rewards 
+are the incentives for the agent to act in a certain way. Maybe it is something like: the "map is not the territory". Rewards is the "map" and energy is the "territory" (real world) 
+
 #### Long Term:
 1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py
 2. Create starter Notebook or Colab 
