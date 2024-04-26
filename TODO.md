@@ -23,7 +23,10 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 8. Alternative rendering other than human? For faster results, once per cycle?
 
-9. Predator-Prey-Grass project
+9. Grass agents regrow at another (random) spot
+
+
+10. Grass agents are clustered instead of randomly distributed
 
 
 Environment:
