@@ -17,7 +17,13 @@ create predator offspring at a random spot which is not occupied by another pred
 5. ~~Introduce penalty for dying prey? The baseline simulation finds that Prey are not very clever in escaping Predators.
 Maybe they need more incentive.~~ STATUS: PASSED
 
-6. Implement death by age, higher probability when agents get older. 
+6. Implement age and death by age, higher probability when agents get older. 
+
+7. store n_active_agents in time cycle array for display of Lotka-Volterra
+
+8. Alternative rendering other than human? For faster results, once per cycle?
+
+9. Predator-Prey-Grass project
 
 
 Environment:
