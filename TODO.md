@@ -28,6 +28,8 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 10. Grass agents are clustered instead of randomly distributed
 
+11. Render function in module?
+
 
 Environment:
 predpreygrass_energy_rewards
