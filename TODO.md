@@ -21,10 +21,9 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 7. ~~store n_active_agents in time cycle array for display of Lotka-Volterra~~. STATUS: PASSED
 
-8. Alternative rendering other than human? For faster results, once per cycle?
+8. ~~Alternative rendering other than human? For faster results, once per cycle?~~ STATUS: ON HOLD
 
 9. Grass agents regrow at another (random) spot
-
 
 10. Grass agents are clustered instead of randomly distributed
 
