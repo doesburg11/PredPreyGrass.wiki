@@ -12,4 +12,4 @@ This escape possibility is because a prey, even when at risk of being caught in 
 
 However, this particular Prey behavior goes largely unnoticed in benchmark display because the simulation is trained in a **parallel** environment where all agents decide simultaneously, rather than in a turn-based fashion (remember: the simulation is parallel trained but evaluated in a turn based fashion). 
 
-***Prey*** At first glance, Prey are sometimes relatively easy caught by Predators. This is maybe due to that no penalty given for "dying". When a (severe) penalty for being eaten by Predators is given, then Prey tend to be more careful and stay put of the observation range of Predators more often. 
+***Prey*** At first glance, Prey let themselves sometimes easily caught by Predators in the benchmark configuration. This is maybe due to that no penalty is given for "dying". When a (severe) penalty for being eaten by Predators is given, then Prey tend to be more careful and stay out of the observation range of Predators more often. 
