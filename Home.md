@@ -1,3 +1,7 @@
+### Features of the model
+
+
+
 ### Design restrictions and workarounds for the environment and the PPO algorithm 
 
 This Wiki is merely a notebook from the author, rather than the "ultimate truth". Suggestions, remarks and corrections by raising an Issue are more than welcome!
