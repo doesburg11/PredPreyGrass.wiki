@@ -24,8 +24,6 @@ Due to unexpected behavior when agents terminate during a simulation in PettingZ
 
 This architecture provides an alternative to the unexpected behavior of individual agents terminating during simulation in the standard PettingZoo API and circumvents the PPO-algorithm's requirement of an unchanged number of agents during training. In that sense it is comparable to SuperSuit's "Black Death" wrapper.
 
-In reinforcement learning, the environment and the agent interact through a well-defined interface, which typically includes methods for the agent to take actions and receive observations, rewards, and termination signals from the environment.
-
 #### Restrictions for Multi Agent Reinforcement Learning and the PPO Algorithm
 
 1. All Observation ranges must be equal [?]
