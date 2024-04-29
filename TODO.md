@@ -25,11 +25,12 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 9. Grass agents regrow at another (random) spot
 
-10. Grass agents are clustered instead of randomly distributed
+10. Grass agents are clustered instead of randomly distributed? Other grass reproduction mechanism?
 
 11. Render function in module?
 
-13. Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice?
+13. Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? No eating reward, only survival and reproduction rewards? Sparse rewards? Limited age?
+
 
 
 
