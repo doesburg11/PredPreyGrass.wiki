@@ -8,7 +8,7 @@ Environment: predator_prey_gras_fixed_rewards.py
 
 ***Prey***:
 
--Prey try to escape attacking Predators. Moreover, Prey apparently find out the observation range of Predators and sometimes try to maneuver outside the Predator's observation range.
+-Prey try to escape attacking Predators. Moreover, Prey apparently find out the observation range of Predators and sometimes try to stay out outside the Predator's observation range. This is obviously only the case if Prey have a larger observation range than Predators.
 
 -Since the prey and predators strictly move within a Von Neumann neighborhood (left/right/up/down/stay) rather than a Moore neighborhood, it might be tempting to assume that prey can consistently outmaneuver a given predator, ensuring it is never caught. However this is under the conditions that: 
 1) the agents move in a turn-based fashion
