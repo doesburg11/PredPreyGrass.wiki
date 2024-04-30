@@ -4,7 +4,9 @@ Environment: predator_prey_gras_fixed_rewards.py
 -In the trained configurations, predators tend to hover around grass agents to capture prey. However, this strategy is less frequent when 'energy_loss_per_step_predator' becomes more negative, incentivizing predators to abandon the 'wait-and-see' approach. 
 -Predators sometimes engage into cooperation with another Predator to catch a single Prey. However, the benchmark configuration only gives a reward to the one Predator who ultimately catches the Prey. Therefore, this cooperating behavior can only be attributed to the higher overall probability per agent to catch a Prey in tandem.
 
-***Prey***: Since the prey and predators strictly move within a Von Neumann neighborhood (left/right/up/down/stay) rather than a Moore neighborhood, it might be tempting to assume that prey can consistently outmaneuver a given predator, ensuring it is never caught. However this is under the conditions that: 
+***Prey***:
+-Prey try to escape attacking Predators. Moreover, Prey apparently find out the observation range of Predators and sometimes try to maneuver outside the Predator's observation range.
+-Since the prey and predators strictly move within a Von Neumann neighborhood (left/right/up/down/stay) rather than a Moore neighborhood, it might be tempting to assume that prey can consistently outmaneuver a given predator, ensuring it is never caught. However this is under the conditions that: 
 1) the agents move in a turn-based fashion
 2) no other predators are involved in catching that specific prey; ie. no cooperation among Predators. 
 
@@ -12,4 +14,4 @@ This escape possibility is because a prey, even when at risk of being caught in 
 
 However, this particular Prey behavior goes largely unnoticed in benchmark display because the simulation is trained in a **parallel** environment where all agents decide simultaneously, rather than in a turn-based fashion (remember: the simulation is parallel trained but evaluated in a turn based fashion). 
 
-***Prey*** At first glance, Prey let themselves sometimes easily caught by Predators in the benchmark configuration. This is maybe due to that no penalty is given for "dying". When a (severe) penalty for being eaten by Predators is given, then Prey tend to be more careful and stay out of the observation range of Predators more often. 
+-At first glance, Prey let themselves sometimes easily caught by Predators in the benchmark configuration. This is maybe due to that no penalty is given for "dying". When a (severe) penalty for being eaten by Predators is given, then Prey tend to be more careful and stay out of the observation range of Predators more often. 
