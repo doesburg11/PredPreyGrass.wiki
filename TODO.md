@@ -29,7 +29,12 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 11. ~~Render function in module~~? STATUS: ON HOLD
 
-13. Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? No eating reward, only survival and reproduction rewards? Sparse rewards? Limited age?
+13. Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
+
+14. ~~No eating reward, only survival and reproduction rewards? Sparse rewards?~~ STATUS: PASSED
+
+15. Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env)
+
 
 
 
