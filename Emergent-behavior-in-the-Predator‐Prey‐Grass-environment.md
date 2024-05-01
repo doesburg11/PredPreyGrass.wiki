@@ -1,6 +1,7 @@
 Environment: predator_prey_grass.py
 
 ***Predators***: 
+
 -Predators pursue prey even when there is no reward for eating Prey in the reward function. In such cases, they consume prey as a means to reproduce, a process that requires sufficient energy. The threshold energy level for reproduction can only be attained through consuming prey. Therefore, predators learn to consume prey without the promise of immediate rewards, bit attain a reward for reproduction.
 -In the trained configurations, predators tend to hover around grass agents to capture prey. However, this strategy is less frequent when 'energy_loss_per_step_predator' becomes more negative, incentivizing predators to abandon the 'wait-and-see' approach. 
 
