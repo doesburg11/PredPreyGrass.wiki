@@ -35,11 +35,13 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 15. Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env)
 
--- Optionality to display energy graph with "human" gird
+-- Optionality to display energy graph with "human" grid, in evaluate file
 
 -- age?
 
--- length episode in evaluate files
+-- length episode in evaluate files max_len/min_len?
+
+-- measure system energy "in" and effectiveness
  
 
 
