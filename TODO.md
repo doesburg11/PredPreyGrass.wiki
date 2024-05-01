@@ -59,6 +59,7 @@ prey_outrun_predator
 how often predator catches prey
 how often prey eats grass
 episode length
+n_stupid moves prey
 
 
 
