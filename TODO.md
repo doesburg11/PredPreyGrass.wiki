@@ -44,7 +44,7 @@ Maybe they need more incentive.~~ STATUS: PASSED
 -- measure system energy "in" and effectiveness
 
 
-—- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
+-- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
 Evaluation statistics. We analyze all results in terms of the
 number of each agent type (preyCount, predCount), how often prey
 outrun predator (calculated as a decrease in neighboring predators
@@ -52,6 +52,14 @@ after movement, outran), how often predator catches prey (preda-
 tor eats, caught), how long the simulation runs before prey and
 predator decrease to zero (ending), how often prey eat (preyEat),
 and each species’ hunger level (preyHunger, predHunger)]
+
+Metrics:
+n_active_agents : done
+prey_outrun_predator
+how often predator catches prey
+how often prey eats grass
+episode length
+
 
 
 
