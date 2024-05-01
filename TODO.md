@@ -39,7 +39,7 @@ Maybe they need more incentive.~~ STATUS: PASSED
 
 -- age?
 
--- length episode in evaluate files max_len/min_len?
+-- length episode in evaluate files max_len/min_len? also detect which species perishes?
 
 -- measure system energy "in" and effectiveness
  
