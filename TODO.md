@@ -42,7 +42,9 @@ Maybe they need more incentive.~~ STATUS: PASSED
 -- length episode in evaluate files max_len/min_len? also detect which species perishes?
 
 -- measure system energy "in" and effectiveness
- 
+
+
+—- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle (olsen)
 
 
 
