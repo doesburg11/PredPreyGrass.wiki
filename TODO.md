@@ -38,6 +38,8 @@ Maybe they need more incentive.~~ STATUS: PASSED
 -- Optionality to display energy graph with "human" gird
 
 -- age?
+
+-- length episode in evaluate files
  
 
 
