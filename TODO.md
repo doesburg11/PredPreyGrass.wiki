@@ -31,7 +31,7 @@ how often prey eats grass
 episode length
 n_stupid moves prey
 
-8. Make train.py train only. Remove eval.
+8. ~~Make train.py train only. Remove eval.~~
 
 
 
