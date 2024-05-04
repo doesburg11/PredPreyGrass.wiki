@@ -10,7 +10,7 @@ predpreygrass_create_agents
 
 4. Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
 
-5. Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env) length episode in evaluate files max_len/min_len? also detect which species perishes?
+5. ~~Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env) length episode in evaluate files max_len/min_len? also detect which species perishes?~~
 
 6. measure system energy "in" and effectiveness
 
