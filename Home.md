@@ -4,16 +4,18 @@ This Wiki is merely a notebook from the author, rather than the "ultimate truth"
 
 The model demonstrates for instance:
 - Bounded grid environment
+- Restricted to one similar agent type per cell
 - Three agent types: Predator, Prey and Grass
 - Two learning agent types: Predator and Prey, learning to move in a Von Neumann neighborhood
-- Learning agents have partially observations of the entire model state; Prey can see farther than Predators
+- Learning agents have partially observations of the entire model state; Prey can see farther than Predators in the baseline
 - Learned behavior of Predators and Prey as such to avoid being eaten or starving to death
 - Predators and Prey loose energy due to movement and homeostasis
 - Grass gains energy due to photosynthesis
 - Dynamically removing agents from the grid when eaten (Prey and Grass) or starving to death (Predator and Prey)
+- Dynamically adding agents to the grid when Predators or Prey gain sufficient energy to reproduce asexually
+- Part of the energy of the parent is transferred to the child if reproduction occurs
 - Grass is removed from grid after being eaten by prey, but regrows at the same spot after a certain number of steps 
 - Episode ends when either all Predators or all Prey are dead
-- Restricted to one similar agent type per cell
 
 
 ### Design restrictions and workarounds for the environment and the PPO algorithm 
