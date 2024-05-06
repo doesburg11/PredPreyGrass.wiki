@@ -2,19 +2,19 @@
 Environment:
 predpreygrass_create_agents
 
--- Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. Implement callback logger.
+- Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. Implement callback logger.
 
--- Implement age and death by age, higher probability when agents get older. 
+- Implement age and death by age, higher probability when agents get older. 
 
--- Grass agents are clustered instead of randomly distributed? Other grass reproduction mechanism?
+- Grass agents are clustered instead of randomly distributed? Other grass reproduction mechanism?
 
--- Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
+- Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
 
--- ~~Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env) length episode in evaluate files max_len/min_len? also detect which species perishes?~~
+- ~~Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env) length episode in evaluate files max_len/min_len? also detect which species perishes?~~
 
--- measure system energy "in" and effectiveness
+- measure system energy "in" and effectiveness
 
--- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
+- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
 Evaluation statistics. We analyze all results in terms of the
 number of each agent type (preyCount, predCount), how often prey
 outrun predator (calculated as a decrease in neighboring predators
@@ -31,7 +31,7 @@ how often prey eats grass
 episode length
 n_stupid moves prey
 
--- ~~Make train.py train only. Remove eval.~~
+- ~~Make train.py train only. Remove eval.~~
 
 
 #### Long Term:
