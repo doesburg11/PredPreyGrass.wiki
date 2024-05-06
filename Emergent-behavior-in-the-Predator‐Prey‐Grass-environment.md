@@ -2,16 +2,16 @@ Environment: predator_prey_grass.py
 
 ***Predators***: 
 
--Predators pursue prey even when there is no reward for eating Prey in the reward function. In such cases, they consume prey as a means to reproduce, a process that requires sufficient energy. The threshold energy level for reproduction can only be attained through consuming prey. Therefore, predators learn to consume prey without the promise of immediate rewards, but   attain a reward for reproduction.
+- Predators pursue prey even when there is no reward for eating Prey in the reward function. In such cases, they consume prey as a means to reproduce, a process that requires sufficient energy. The threshold energy level for reproduction can only be attained through consuming prey. Therefore, predators learn to consume prey without the promise of immediate rewards, but   attain a reward for reproduction.
 -In the trained configurations, predators tend to hover around grass agents to capture prey. However, this strategy is less frequent when 'energy_loss_per_step_predator' becomes more negative, incentivizing predators to abandon the 'wait-and-see' approach. 
 
--Predators sometimes engage into cooperation with another Predator to catch a single Prey. However, the benchmark configuration only gives a reward to the one Predator who ultimately catches the Prey. Therefore, this cooperating behavior can only be attributed to the higher overall probability per agent to catch a Prey in tandem.
+- Predators sometimes engage into cooperation with another Predator to catch a single Prey. However, the benchmark configuration only gives a reward to the one Predator who ultimately catches the Prey. Therefore, this cooperating behavior can only be attributed to the higher overall probability per agent to catch a Prey in tandem.
 
 ***Prey***:
 
--Prey try to escape attacking Predators. Moreover, Prey apparently find out the observation range of Predators and sometimes try to stay out outside the Predator's observation range. This is obviously only the case if Prey have a larger observation range than Predators.
+- Prey try to escape attacking Predators. Moreover, Prey apparently find out the observation range of Predators and sometimes try to stay out outside the Predator's observation range. This is obviously only the case if Prey have a larger observation range than Predators.
 
--Since the prey and predators strictly move within a Von Neumann neighborhood (left/right/up/down/stay) rather than a Moore neighborhood, it might be tempting to assume that prey can consistently outmaneuver a given predator, ensuring it is never caught. However this is under the conditions that: 
+- Since the prey and predators strictly move within a Von Neumann neighborhood (left/right/up/down/stay) rather than a Moore neighborhood, it might be tempting to assume that prey can consistently outmaneuver a given predator, ensuring it is never caught. However this is under the conditions that: 
 1) the agents move in a turn-based fashion
 2) no other predators are involved in catching that specific prey; ie. no cooperation among Predators. 
 
