@@ -2,8 +2,9 @@ Environment: predator_prey_grass.py
 
 ***Predators***: 
 
+- In the trained configurations, predators tend to hover around grass agents to capture prey. However, this strategy is less frequent when 'energy_loss_per_step_predator' becomes more negative, incentivizing predators to abandon the 'wait-and-see' approach. 
+
 - Predators pursue prey even when there is no reward for eating Prey in the reward function. In such cases, they consume prey as a means to reproduce, a process that requires sufficient energy. The threshold energy level for reproduction can only be attained through consuming prey. Therefore, predators learn to consume prey without the promise of immediate rewards, but   attain a reward for reproduction.
--In the trained configurations, predators tend to hover around grass agents to capture prey. However, this strategy is less frequent when 'energy_loss_per_step_predator' becomes more negative, incentivizing predators to abandon the 'wait-and-see' approach. 
 
 - Predators sometimes engage into cooperation with another Predator to catch a single Prey. However, the benchmark configuration only gives a reward to the one Predator who ultimately catches the Prey. Therefore, this cooperating behavior can only be attributed to the higher overall probability per agent to catch a Prey in tandem.
 
