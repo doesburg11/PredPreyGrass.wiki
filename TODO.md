@@ -14,7 +14,7 @@ predpreygrass_create_agents
 
 - measure system energy "in" and effectiveness
 
-- outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
+- ~~outran parameter prey: when number of prey in observation range of predator is smaller in next cycle [Olsen:
 Evaluation statistics. We analyze all results in terms of the
 number of each agent type (preyCount, predCount), how often prey
 outrun predator (calculated as a decrease in neighboring predators
@@ -31,7 +31,7 @@ prey_outrun_predator
 how often predator catches prey
 how often prey eats grass
 episode length
-n_stupid moves prey
+n_stupid moves prey~~
 
 - ~~Make train.py train only. Remove eval.~~
 
