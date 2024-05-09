@@ -24,10 +24,10 @@ At first glance, Prey let themselves sometimes easily caught by Predators in the
 
 This is illustrated by tuning the death_reward_prey in the configuration:  
 
-<p align="center"><i>Gradual hyperparameter tuning can lead to radical shifts in outcomes</i></p>
+<p align="center"><i>Evading behavior Prey towards Predators can be enforced by penalizing death for Prey</i></p>
 <p align="center">
     <img src="https://github.com/doesburg11/PredPreyGrass/blob/main/assets/images/death_reward_prey_v_episode_length.png" width="450" height="270"/>
 </p>
 
-Prey are still trying to escape from Predators, even when the penalty for dying is set to zero. This is because the "ultimate" reward is for reproduction, which is optimized for Prey if evading Predators. However, if a penalty for dying is introduced, Prey will try to avoid Predators even more. This can be concluded from a rising average age of Prey when the penalty is increased to -5 (thereafter the system breaks).
+Prey are still trying to escape from Predators, even when the penalty for dying is set to zero. This is because the "ultimate" reward is for reproduction for Prey, which is optimized when Prey are evading Predators. However, if an additional penalty for dying is introduced, Prey will try to avoid Predators even more. This can be concluded from a rising average age of Prey when the penalty is increased to -5 (thereafter the system breaks).
 
