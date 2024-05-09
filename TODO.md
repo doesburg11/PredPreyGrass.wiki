@@ -21,11 +21,11 @@ outrun predator (calculated as a decrease in neighboring predators
 after movement, outran), how often predator catches prey (preda-
 tor eats, caught), how long the simulation runs before prey and
 predator decrease to zero (ending), how often prey eat (preyEat),
-and each species’ hunger level (preyHunger, predHunger)]. 
+and each species’ hunger level (preyHunger, predHunger)].~~ 
 
-- Take measure of Prey outrunning Predators when they are in the "inner" or "outer" ring of Predator 
+- ~~Take measure of Prey outrunning Predators when they are in the "inner" or "outer" ring of Predator ~~
 
-Metrics:
+~~Metrics:
 n_active_agents : done
 prey_outrun_predator
 how often predator catches prey
