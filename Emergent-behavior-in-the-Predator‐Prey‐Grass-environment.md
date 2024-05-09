@@ -22,4 +22,12 @@ However, this particular Prey behavior goes largely unnoticed in benchmark displ
 
 At first glance, Prey let themselves sometimes easily caught by Predators in the benchmark configuration. This is maybe due to that no penalty is given for "dying". When a (severe) penalty for being eaten by Predators is given, then Prey tend to be more careful and stay out of the observation range of Predators more often.
 
-This is illustrated by tuning the   
+This is illustrated by tuning the death_reward_prey in the configuration:  
+
+<p align="center"><i>Gradual hyperparameter tuning can lead to radical shifts in outcomes</i></p>
+<p align="center">
+    <img src="https://github.com/doesburg11/PredPreyGrass/blob/main/assets/images/death_reward_prey_v_episode_length.png" width="450" height="270"/>
+</p>
+
+Prey are still trying to escape from Predators, even when the penalty for dying is set to zero. This is because the "ultimate" reward is for reproduction, which is optimized for Prey if evading Predators. However, if a penalty for dying is introduced, Prey will try to avoid Predators even more. This can be concluded from a rising average age of Prey when the penalty is increased to -5 (thereafter the system breaks).
+
