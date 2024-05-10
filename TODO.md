@@ -2,7 +2,7 @@
 Environment:
 predpreygrass_create_agents
 
-- Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html\
+- Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
 - Separate energy steps from energy step rewards, also separete movement  action [1,2,3,4] from non movement [0(?)].. Last only homeostatic energy.Ultimately use only reproduction rewards as sparse rewards and set reward_steps to zero. See if it still leads to the same behavior.
 
