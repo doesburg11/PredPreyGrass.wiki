@@ -3,7 +3,7 @@ Environment:
 
 - Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
-- Implement environment with SuperSuit's black death. Black death finds observations form reset/step and zeros all other (non-active) observations. It likely extracts the non-active observations from the observation space.
+- Implement environment with SuperSuit's black death. Black death finds observations from reset/step and zeros all other (non-active) observations. It likely extracts the non-active observations from the observation space.
 
 - Separate movement action [0,1, 3,4] from non-movement [2]. Last only homeostatic energy. separate step_energy and move_energy?
 
