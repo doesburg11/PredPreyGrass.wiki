@@ -1,18 +1,17 @@
 #### Short Term:
 Environment:
-predpreygrass_create_agents
 
 - Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
-- Separate energy steps from energy step rewards, also separete movement  action [1,2,3,4] from non movement [0(?)].. Last only homeostatic energy.Ultimately use only reproduction rewards as sparse rewards and set reward_steps to zero. See if it still leads to the same behavior.
+- Separate energy steps from energy step rewards, also separate movement  action [0,1, 3,4] from non movement [2]. Last only homeostatic energy. ~~Ultimately use only reproduction rewards as sparse rewards and set reward_steps to zero. See if it still leads to the same behavior.~~
 
-- Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. Implement callback logger.
+- Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. ~~Implement callback logger.~~
 
-- ~~Implement age and death by age, higher probability when agents get older.~~ 
+- ~~Implement age and death by age~~, higher probability dying when agents get older? 
 
 - Grass agents are clustered instead of randomly distributed? Other grass reproduction mechanism?
 
-- Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivices not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
+- Own energy in observation? max_speed depending on energy?  speed (number of gird cells in one step? ) a choice? Heavier penalty on moving, incentivizes not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age?
 
 - ~~Implement metric: len_per_episode for tracking success of ecosystem. Probably in Tensorboard? (Despite that EvalCallBack does not work with non-gymnasium env) length episode in evaluate files max_len/min_len? also detect which species perishes?~~
 
@@ -44,4 +43,5 @@ n_stupid moves prey~~
 1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py, or a pre-trained program.
 2. Create starter Notebook or Colab 
 3. Badges in readme
+4. Implement environment with SuperSuit's black death
 
