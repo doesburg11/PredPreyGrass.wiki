@@ -1,13 +1,13 @@
 #### Short Term:
 Environment:
 
-- Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
-
 - Implement environment with SuperSuit's black death. Black death finds observations from reset/step and zeros all other (non-active) observations. It likely extracts the non-active observations from the observation space.
+
+- Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
 - Separate movement action [0,1, 3,4] from non-movement [2]. Last only homeostatic energy. separate step_energy and move_energy?
 
-- Implement own energy into observation? Because Prey don't know it's energy it probably takes often a decision of certain death and eating grass because its likely probabilisticly beneficial (it has a high chance of reproduction) to do so.
+- Implement own energy into observation. Because Prey don't know it's energy it probably takes often a decision of certain death and eating grass because its likely probabilisticly beneficial (it has a high chance of reproduction) to do so. This can be accomplished by changing the observation space of the prey channel (or all channels). Instead of ones and zeros the ones need to be exchanged with the energy number of the agent. 
 
 - Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. 
 
