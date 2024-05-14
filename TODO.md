@@ -1,6 +1,5 @@
 #### Short Term:
 Environment:
-- set reproduction treshold higher for agents in order that the choice for Prey to eat above getting eaten is less obvious. Prey already after eating two grass agents can reproduce, so they take the chance even if getting eaten is obvious. 
 
 - Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
