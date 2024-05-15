@@ -7,10 +7,6 @@ Environment:
 
 - Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. 
 
-- AEC implementation like: SB3: Action Masked PPO for Connect Four?
-
-- ~~Implement environment with SuperSuit's black death. Black death finds observations from reset/step and zeros all other (non-active) observations. It likely extracts the non-active observations from the observation space.~~
-
 - Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
 
 - Separate movement action [0,1, 3,4] from non-movement [2]. Last only homeostatic energy. separate step_energy and move_energy?
