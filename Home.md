@@ -28,12 +28,7 @@ This architecture provides an alternative to the unexpected behavior of individu
 
 #### Restrictions for Multi Agent Reinforcement Learning and the PPO Algorithm
 
-1. All Observation ranges must be equal [?]
-2. All Observation spaces must be equal [?]
-3. All action spaces must be equal [?]
-4. The number of agents must remain equal [?]
-
-In the case of environments following the Farama Gymnasium interface, which is a common standard, the `step` method is used to advance the environment's state. The `step` method takes an action as input and returns four values: the new observation (state), the reward, a boolean indicating whether an agent has terminated, a boolean when the episode was truncated, and additional info. **The order of these return values is fixed, so the agent knows that the second value is the reward**.
+MarkovVectorEnv does not support environments with varying numbers of active agents. In the case of environments following the Farama Gymnasium interface, which is a common standard, the `step` method is used to advance the environment's state. The `step` method takes an action as input and returns four values: the new observation (state), the reward, a boolean indicating whether an agent has terminated, a boolean when the episode was truncated, and additional info. **The order of these return values is fixed, so the agent knows that the second value is the reward**.
 
 Here's a simplified example:
 
