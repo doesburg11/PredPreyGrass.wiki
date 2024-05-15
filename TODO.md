@@ -3,6 +3,8 @@ Environment:
 
 - Implement own energy into observation. Because Prey don't know it's energy it probably takes often a decision of certain death and eating grass because its likely probabilisticly beneficial (it has a high chance of reproduction) to do so. This can be accomplished by changing the observation space of the prey channel (or all channels). Instead of ones and zeros the ones need to be exchanged with the energy number of the agent. 
 
+- AEC implementation like: SB3: Action Masked PPO for Connect Four?
+
 - ~~Implement environment with SuperSuit's black death. Black death finds observations from reset/step and zeros all other (non-active) observations. It likely extracts the non-active observations from the observation space.~~
 
 - Logging video's or images via tensorboard callback. https://stable-baselines3.readthedocs.io/en/master/guide/tensorboard.html
