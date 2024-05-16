@@ -11,7 +11,9 @@ Environment:
 
 - Grass agents are clustered instead of randomly distributed? Other grass reproduction mechanism?
 
-- measure system energy "in" and effectiveness
+- measure system energy "in" and effectiveness. This need full transerability of energy (+ maybe some "leakage")
+
+- test if ray rllib new stack, has a protocol for classin etc and better scalability and project this to the PPG-project
 
 
 #### Long Term:
