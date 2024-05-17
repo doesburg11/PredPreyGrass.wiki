@@ -3,6 +3,8 @@ Environment:
 
 - Implement own energy into observation. Because Prey don't know it's energy it probably takes often a decision of certain death and eating grass because its likely probabilisticly beneficial (it has a high chance of reproduction) to do so. This can be accomplished by changing the observation space of the prey channel (or all channels). Instead of ones and zeros the ones need to be exchanged with the energy number of the agent. max_speed depending on energy?  speed (number of grid cells in one step? ) a choice? Heavier penalty on moving, incentivizes not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age? Higher probability dying when agents get older? 
 
+- If agents see eachother's energy perhaps implement a (small) change of dying for a predator attacking a prey, maybe that will prevent the predator from attacking?
+
 - Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. 
 
 - cleanup
