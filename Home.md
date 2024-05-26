@@ -3,7 +3,7 @@ This Wiki is merely a notebook from the author, rather than the "ultimate truth"
 ### Features of the model
 
 The model demonstrates for instance:
-- Bounded grid environment
+- The environment is a bounded grid world and the agents move within a Von Neumann neighborhood.
 - Restricted to one similar agent type per cell
 - Three agent types: Predator, Prey and Grass
 - Two learning agent types: Predator and Prey, learning to move in a Von Neumann neighborhood
