@@ -7,6 +7,7 @@ Environment:
 - If agents see eachother's energy perhaps implement a (small) change of dying for a predator attacking a prey, maybe that will prevent the predator from attacking? Maybe even fully dependant on energy differences?
 
 - Since reusing "dead" agents is probably flawed, implement a version without reusing? Perhaps evaluate the two versions. Not reusing agents could be very computationally intensive. tuple sampling by a new agent (S,A,R,S') are not depending on past (cumulative) rewards? Find out how sampling works in sb3. 
+- fluctuate energy_per_step_grass to simulate better weather conditions an sunshine. See how the system adapts to these fluctuations
 
 - cleanup
 
