@@ -1,7 +1,13 @@
 #### Short Term:
 Environment:
 
-- Implement a 'fertile strip' where grass can grow. This strip is possibly squared with changing dimensions and changing position in the gridworld. The changes can occur randomly at runtime but not too often, acting as a regime shift. 
+- create non-transparent walls in the gridworld, where agents can hide behind
+
+- create possibilities to move walls in cooperation with multiple agents; expand action space
+
+- create possibilities to defend for agents (other than trying to escape); cannot be eaten when grouped together?
+
+- ~~Implement a 'fertile strip' where grass can grow. This strip is possibly squared with changing dimensions and changing position in the gridworld. The changes can occur randomly at runtime but not too often, acting as a regime shift.~~
 
 - ~~Implement own energy into observation. Because Prey don't know it's energy it probably takes often a decision of certain death and eating grass because its likely probabilisticly beneficial (it has a high chance of reproduction) to do so. This can be accomplished by changing the observation space of the prey channel (or all channels). Instead of ones and zeros the ones need to be exchanged with the energy number of the agent.~~ max_speed depending on energy?  speed (number of grid cells in one step? ) a choice? Heavier penalty on moving, incentivizes not moving, giving others a chance to move faster (at a cost). Limit max_energy? Only eat when necessary, save energy otherwise? Avoidance behavior if fully energized? Limited age? Higher probability dying when agents get older? 
 -  Graphically make agent size in grid dependent on energy level?
