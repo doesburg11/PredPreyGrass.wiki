@@ -33,6 +33,6 @@ Environment:
 #### Long Term:
 1. Construct an easy out-of-the-box running example: python train.py and python evaluate.py, or a pre-trained program.
 2. Create starter Notebook or Colab 
-3. Badges in readme
+3. ~~Badges in readme~~
 
 
