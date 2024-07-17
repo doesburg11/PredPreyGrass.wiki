@@ -9,7 +9,7 @@ The model demonstrates for instance:
 - Two learning agent types: Predator and Prey, learning to move in a Von Neumann neighborhood
 - Learning agents have partially observations of the entire model state; Prey can see farther than Predators in the baseline
 - Learned behavior of Predators and Prey as such to avoid being eaten or starving to death
-- Predators and Prey loose energy due to movement and homeostasis
+- Predators and Prey lose energy due to movement and homeostasis
 - Grass gains energy due to photosynthesis
 - Dynamically removing agents from the grid when eaten (Prey and Grass) or starving to death (Predator and Prey)
 - Dynamically adding agents to the grid when Predators or Prey gain sufficient energy to reproduce asexually
