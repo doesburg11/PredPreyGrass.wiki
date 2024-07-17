@@ -13,8 +13,9 @@ The model demonstrates for instance:
 - Grass gains energy due to photosynthesis
 - Dynamically removing agents from the grid when eaten (Prey and Grass) or starving to death (Predator and Prey)
 - Dynamically adding agents to the grid when Predators or Prey gain sufficient energy to reproduce asexually
+- Optionally,a rectangular spawning area per agent type within the grid world can be specified and narrowed down
 - Part of the energy of the parent is transferred to the child if reproduction occurs
-- Grass is removed from grid after being eaten by prey, but regrows at the same spot after a certain number of steps 
+- Grass is removed from the grid world after being eaten by prey, but regrows at the same spot after a certain number of steps 
 - Episode ends when either all Predators or all Prey are dead
 
 
