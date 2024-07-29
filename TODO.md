@@ -1,6 +1,8 @@
 #### Short Term:
 Environment:
 
+- create display where sun provides input energy for grass and register input energy
+
 - create non-transparent walls in the gridworld, where agents can hide behind
 
 - create possibilities to move walls in cooperation with multiple agents; expand action space
