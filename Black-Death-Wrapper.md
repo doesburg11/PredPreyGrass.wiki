@@ -1,3 +1,5 @@
+## Notes:
+
 The wrapper detects agents that are "dead" at reset by comparing the list of agents it expects (i.e., the list of agents in `self.agents`) with the agents for which it receives observations from the environment's `reset` method. If an agent in `self.agents` does not have an entry in the returned observations, the wrapper considers that agent to be "dead" and assigns it a zero observation.
 
 Here's a more detailed breakdown of the process:
