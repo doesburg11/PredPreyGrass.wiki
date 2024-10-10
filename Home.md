@@ -1,4 +1,4 @@
-##Notes:
+## Notes:
 
 ### PettingZoo's last() function and the handling of rewards by the PPO algorithm
 
