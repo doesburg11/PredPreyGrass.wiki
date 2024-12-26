@@ -1,0 +1,55 @@
+https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&invt=AblL8g&project=project-predpreygrass
+
+On the VM Instances page, click the Create Instance button to start configuring a new virtual machine.
+
+[do not yet click "create" yet]
+
+Below the Machine Configuration section, you will find the Boot Disk section.
+
+Scroll Down to the "Boot Disk" Section:
+
+Below the Machine Configuration section, you will find the Boot Disk section.
+Configure Boot Disk:
+
+Click Change to customize the disk settings:
+
+Operating System:
+
+Choose the OS (e.g., Ubuntu 22.04 LTS).
+
+Boot Disk Type:
+
+Choose between Standard Persistent Disk (cheaper, slower) or SSD Persistent Disk (faster, more expensive).
+
+Disk Size:
+
+Set the disk size to 100 GB or more if your repository or dataset requires additional space.
+
+After configuring the disk, click Select to save your changes.
+
+Complete the VM Setup:
+
+Finish setting up the other VM options (e.g., machine type, firewall rules) and click Create to launch the instance.
+
+
+press SSH
+
+sudo apt update && sudo apt upgrade -y
+
+sudo apt install -y git python3 python3-pip
+
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+
+bash Miniconda3-latest-Linux-x86_64.sh
+
+conda create -n predpreygrass python=3.11
+
+conda activate predpreygrass
+
+git clone https://github.com/doesburg11/PredPreyGrass.git
+
+cd PredPreyGrass
+
+pip install -e .
+
+
