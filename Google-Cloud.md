@@ -52,4 +52,16 @@ cd PredPreyGrass
 
 pip install -e .
 
+pip install supersuit==3.9.3 
+
+pip install tensorboard==2.18.0 
+
+pip install stable-baselines3[extra]==2.4.0
+
+conda install -y -c conda-forge gcc=12.1.0
+
+python predpreygrass/single_objective/eval/evaluate_random_policy.py
+
+python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
+
 
