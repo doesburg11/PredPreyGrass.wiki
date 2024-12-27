@@ -23,7 +23,7 @@ Choose between Standard Persistent Disk (cheaper, slower) or SSD Persistent Disk
 
 Disk Size:
 
-Set the disk size to 100 GB or more if your repository or dataset requires additional space.
+Set the disk size to 20 GB or more if your repository or dataset requires additional space.
 
 After configuring the disk, click Select to save your changes.
 
