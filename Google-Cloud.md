@@ -64,4 +64,11 @@ python predpreygrass/single_objective/eval/evaluate_random_policy.py
 
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
 
+ssh <username>@<external-ip>
+
+petervandoesburg11@34.141.247.47
+
+gcloud compute ssh instance-predpreygrass-32-cores --zone europe-west4-a
+
+gcloud compute scp --recurse instance-predpreygrass-32-cores:/home/petervandoesburg11/PredPreyGrass ~/
 
