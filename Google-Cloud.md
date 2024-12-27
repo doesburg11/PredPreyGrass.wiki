@@ -1,5 +1,8 @@
 https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&invt=AblL8g&project=project-predpreygrass
 
+
+First: SET THE RIGHT NUMBER OF CPUs AND ENVRIONMENTS IN TRAINER.PY!
+
 On the VM Instances page, click the Create Instance button to start configuring a new virtual machine.
 
 [do not yet click "create" yet]
