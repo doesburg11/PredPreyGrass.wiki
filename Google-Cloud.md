@@ -36,7 +36,7 @@ Finish setting up the other VM options (e.g., machine type, firewall rules) and 
 
 
 press SSH
-
+```bash
 sudo apt update && sudo apt upgrade -y
 
 sudo apt install -y git python3 python3-pip
@@ -48,8 +48,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 conda create -n predpreygrass python=3.11
 
 conda activate predpreygrass
-
-git clone https://github.com/doesburg11/PredPreyGrass.git
+```
 
 ```bash
 git clone https://github.com/doesburg11/PredPreyGrass.git
