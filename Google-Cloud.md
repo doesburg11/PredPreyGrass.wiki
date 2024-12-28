@@ -52,7 +52,6 @@ conda activate predpreygrass
 
 ```bash
 git clone https://github.com/doesburg11/PredPreyGrass.git
-```
 cd PredPreyGrass
 
 pip install -e .
@@ -64,6 +63,8 @@ pip install tensorboard==2.18.0
 pip install stable-baselines3[extra]==2.4.0
 
 conda install -y -c conda-forge gcc=12.1.0
+
+```
 
 python predpreygrass/single_objective/eval/evaluate_random_policy.py
 
