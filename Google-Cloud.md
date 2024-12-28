@@ -51,6 +51,9 @@ conda activate predpreygrass
 
 git clone https://github.com/doesburg11/PredPreyGrass.git
 
+```bash
+git clone https://github.com/doesburg11/PredPreyGrass.git
+```
 cd PredPreyGrass
 
 pip install -e .
