@@ -137,6 +137,7 @@ model = PPO(
 
 # Train the model
 model.learn(total_timesteps=10_000_000)
+```
 
 **Download output locally**
 
