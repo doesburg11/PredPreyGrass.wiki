@@ -139,6 +139,13 @@ model = PPO(
 model.learn(total_timesteps=10_000_000)
 ```
 
+### General Rule of Thumb * For large rollouts: * Use a `batch_size` that is **just below the median** factor of the rollout size. * For smaller rollouts or memory constraints: * Drop down to **1/4** or **1/8** of the rollout size but avoid excessive fragmentation.”
+
+
+
+
+
+
 
 
 
