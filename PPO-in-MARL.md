@@ -16,3 +16,7 @@ Difference between Total Rollout Size and Batch Size
 | **Scope**               | Covers all the data gathered during a rollout. | A subset of the rollout used in one update.   |
 | **Role in PPO**         | Defines the total data collected before optimization. | Defines the data processed in each gradient step. |
 | **Hyperparameter?**     | Determined by `n_steps`, `n_envs`, and (if applicable) `n_agents`. | Set by the user, independent of rollout size. |
+
+
+Default batch_size in Stable-Baselines3 PPO is equal to the total rollout size (n_steps * n_envs).
+While this is suitable for many scenarios, explicitly specifying batch_size can provide finer control over mini-batch updates and computational efficiency, especially for larger rollouts.
