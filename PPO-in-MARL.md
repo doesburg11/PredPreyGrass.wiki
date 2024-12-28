@@ -87,3 +87,54 @@ model = PPO(
 # Train the model
 model.learn(total_timesteps=10_000_000)
 
+- **Chosen `batch_size = 64,000`**:
+- \(1,638,400 / 64,000 = 25.6\), resulting in:
+  - 25 full mini-batches.
+  - 1 truncated mini-batch of size 38,400.
+
+### Recommended Fix
+To avoid truncated mini-batches, choose a `batch_size` that is a **factor of the Rollout Buffer Size (1,638,400)**.
+
+### Valid `batch_size` Options
+The factors of `1,638,400` include:
+| **Valid Batch Sizes** | **Explanation**                |
+|-----------------------|--------------------------------|
+| **2048**              | Small batch size, stable.     |
+| **8192**              | Medium batch size.            |
+| **32,768**            | Balanced batch size.          |
+| **65,536**            | Efficient for large rollouts. |
+| **1,638,400**         | Full rollout as one batch.    |
+
+---
+
+### Suggested `batch_size`
+- **Recommended Value:** **32,768**
+- Balances memory usage and training efficiency.
+- Produces:
+  - \(1,638,400 / 32,768 = 50\) mini-batches per epoch.
+
+---
+
+### Updated Code Example
+
+```python
+from stable_baselines3 import PPO
+from stable_baselines3.common.env_util import make_vec_env
+
+# Create the environment
+env = make_vec_env("CartPole-v1", n_envs=800)
+
+# Initialize PPO with a batch_size that is a factor of the rollout size
+model = PPO(
+  "MlpPolicy",
+  env,
+  n_steps=2048,
+  batch_size=32_768,  # A factor of 1,638,400
+  n_epochs=10,
+  verbose=1
+)
+
+# Train the model
+model.learn(total_timesteps=10_000_000)
+
+
