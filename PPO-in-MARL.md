@@ -146,6 +146,18 @@ model.learn(total_timesteps=10_000_000)
 * Drop down to **1/4** or **1/8** of the rollout size but avoid excessive fragmentation.
 
 
+## Is 50 Mini-Batches Always the Best?
+
+Not necessarily. The optimal number of mini-batches depends on the problem, hardware, and rollout size:
+
+1. **Larger Rollout Sizes**:
+   - More mini-batches (e.g., 100–200) might be appropriate for very large rollouts to process data more thoroughly.
+
+2. **Smaller Rollout Sizes**:
+   - Fewer mini-batches (e.g., 10–20) might suffice for smaller rollouts.
+
+
+
 
 
 
