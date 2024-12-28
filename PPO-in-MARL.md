@@ -20,3 +20,70 @@ Difference between Total Rollout Size and Batch Size
 
 Default batch_size in Stable-Baselines3 PPO is equal to the total rollout size (n_steps * n_envs).
 While this is suitable for many scenarios, explicitly specifying batch_size can provide finer control over mini-batch updates and computational efficiency, especially for larger rollouts.
+
+
+---
+
+### Guidelines for Choosing `batch_size`
+
+1. **Divisibility**:
+   - The `batch_size` should divide evenly into the total rollout size to avoid leftover data.
+   - Good choices for `batch_size` are divisors of `1,638,400`.
+
+2. **Memory Considerations**:
+   - Larger `batch_size` values require more memory for each gradient update.
+   - Smaller `batch_size` values reduce memory usage but can make gradient updates noisier.
+
+3. **Gradient Update Efficiency**:
+   - Smaller `batch_size` values allow more mini-batches per epoch, increasing the number of gradient steps.
+
+4. **Typical Values**:
+   - Commonly used `batch_size` values are between `16,000` and `128,000`, depending on hardware capabilities.
+
+---
+
+### Good `batch_size` Options
+
+| **Batch Size** | **Explanation**                                  |
+|----------------|--------------------------------------------------|
+| **16,384**     | Small, more mini-batches, less memory usage.     |
+| **32,768**     | A balance between computation and memory.        |
+| **64,000**     | Efficient for most modern GPUs.                  |
+| **128,000**    | Larger batch, stable gradients, higher memory.   |
+
+---
+
+### Suggested Configuration
+- A **`batch_size` of 64,000** is a good choice for this setup:
+  - Divides evenly into `1,638,400`:
+    ```
+    1,638,400 ÷ 64,000 = 25.6 (≈ 25 mini-batches per epoch)
+    ```
+  - Requires moderate memory.
+  - Provides stable gradient updates without excessive noise.
+
+---
+
+### Example Code with Recommended `batch_size`
+
+```python
+from stable_baselines3 import PPO
+from stable_baselines3.common.env_util import make_vec_env
+from supersuit import pettingzoo_env_to_vec_env_v1
+
+# Example: Multi-agent custom environment with PettingZoo
+env = make_vec_env("CustomMultiAgentEnv", n_envs=8)
+
+# Initialize PPO with recommended batch_size
+model = PPO(
+    "MlpPolicy",
+    env,
+    n_steps=2048,
+    batch_size=64_000,  # Recommended batch size
+    n_epochs=10,        # Default number of epochs
+    verbose=1
+)
+
+# Train the model
+model.learn(total_timesteps=10_000_000)
+
