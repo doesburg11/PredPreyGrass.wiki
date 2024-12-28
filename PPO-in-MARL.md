@@ -86,6 +86,7 @@ model = PPO(
 
 # Train the model
 model.learn(total_timesteps=10_000_000)
+```
 
 - **Chosen `batch_size = 64,000`**:
 - \(1,638,400 / 64,000 = 25.6\), resulting in:
