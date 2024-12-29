@@ -38,38 +38,50 @@ Finish setting up the other VM options (e.g., machine type, firewall rules) and 
 press SSH
 ```bash
 sudo apt update && sudo apt upgrade -y
-
+```
+```bash
 sudo apt install -y git python3 python3-pip
-
+```
+```bash
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-
+```
+```bash
 bash Miniconda3-latest-Linux-x86_64.sh
-
+```
+```bash
 conda create -n predpreygrass python=3.11
-
+```
+```bash
 conda activate predpreygrass
 ```
 
 ```bash
 git clone https://github.com/doesburg11/PredPreyGrass.git
-cd PredPreyGrass
-
-pip install -e .
-
-pip install supersuit==3.9.3 
-
-pip install tensorboard==2.18.0 
-
-pip install stable-baselines3[extra]==2.4.0
-
-conda install -y -c conda-forge gcc=12.1.0
-
 ```
-
+```bash
+cd PredPreyGrass
+```
+```bash
+pip install -e .
+```
+```bash
+pip install supersuit==3.9.3 
+```
+```bash
+pip install tensorboard==2.18.0 
+```
+```bash
+pip install stable-baselines3[extra]==2.4.0
+```
+```bash
+conda install -y -c conda-forge gcc=12.1.0
+```
+```bash
 python predpreygrass/single_objective/eval/evaluate_random_policy.py
-
+```
+```bash
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
-
+```
 ssh <username>@<external-ip>
 
 petervandoesburg11@34.141.247.47
