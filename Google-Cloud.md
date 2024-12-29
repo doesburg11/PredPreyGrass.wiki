@@ -93,5 +93,8 @@ gcloud compute ssh instance-predpreygrass-32-cores --zone europe-west4-a
 ``` bash
 gcloud compute scp --recurse predpreygrass-2-cores:/home/petervandoesburg11/PredPreyGrass ~/Downloads
 
+gcloud compute scp --recurse --zone=europe-west4-a predpreygrass-2-cores:/home/petervandoesburg11/PredPreyGrass ~/home/doesburg/Downloads
+
+
 ```
 
