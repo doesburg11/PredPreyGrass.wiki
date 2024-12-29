@@ -91,7 +91,7 @@ gcloud compute ssh instance-predpreygrass-32-cores --zone europe-west4-a
 **Download output locally**
 
 ``` bash
-gcloud compute scp --recurse predpreygrass-2-core:/home/petervandoesburg11/PredPreyGrass ~/Downloads
+gcloud compute scp --recurse predpreygrass-2-cores:/home/petervandoesburg11/PredPreyGrass ~/Downloads
 
 ```
 
