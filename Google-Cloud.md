@@ -101,5 +101,9 @@ gcloud compute scp --recurse --zone=europe-west4-a predpreygrass-2-cores:/home/p
 
 ```
 
+``` bash
+cd PredPreyGrass/output/2024-12-29_22:51:45 ~/Downloads
+```
+
 
 
