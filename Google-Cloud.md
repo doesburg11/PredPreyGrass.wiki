@@ -101,9 +101,3 @@ give file name with full root:
 gcloud compute scp --recurse --zone=europe-west4-a predpreygrass-2-cores:/home/petervandoesburg11/PredPreyGrass/output/2024-12-29_22:51:45 ~/Downloads
 ```
 
-``` bash
-cd PredPreyGrass/output/2024-12-29_22:51:45 ~/Downloads
-```
-
-
-
