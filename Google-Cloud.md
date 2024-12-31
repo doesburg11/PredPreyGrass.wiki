@@ -93,7 +93,7 @@ gcloud compute ssh instance-predpreygrass-32-cores --zone europe-west4-a
 give file name with full root:
 
 ``` bash
-/home/petervandoesburg11/PredPreyGrass/output/[timestamp]/output/model.zip
+/home/petervandoesburg11/PredPreyGrass/output/2024-12-29_22:51:45/output/predpreygrass_aec_v0_steps_11_468_800.zip
 ```
 
 
