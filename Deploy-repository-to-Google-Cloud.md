@@ -1,6 +1,6 @@
 https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&invt=AblL8g&project=project-predpreygrass
 
-press SSH
+Press SSH
 
 ```bash
 sudo apt update && 
