@@ -7,9 +7,11 @@ sudo apt update &&
 sudo apt upgrade -y &&
 wget -O miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh &&
 sudo bash miniconda.sh -b -p /usr/local -u &&
-sudo /usr/local/bin/conda init &&
-exec $SHELL &&
-conda create -n predpreygrass python=3.11 &&
+conda create -n predpreygrass python=3.11 -y &&
+sudo conda init
+```
+Restart
+```bash
 conda activate predpreygrass  &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
 cd PredPreyGrass &&
