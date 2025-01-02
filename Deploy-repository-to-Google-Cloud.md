@@ -6,8 +6,8 @@ press SSH
 sudo apt update && 
 sudo apt upgrade -y &&
 wget -O miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh &&
-sudo bash miniconda.sh -b -p /usr/local -u &&
-conda create -n -y predpreygrass python=3.11 &&
+sudo bash miniconda.sh -b -p -y /usr/local -u &&
+conda create -n predpreygrass python=3.11 &&
 conda init &&
 conda activate predpreygrass  &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
