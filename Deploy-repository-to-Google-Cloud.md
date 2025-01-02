@@ -10,7 +10,7 @@ sudo bash miniconda.sh -b -p /usr/local -u &&
 conda create -n predpreygrass python=3.11 -y &&
 sudo conda init
 ```
-Restart
+Restart shell
 ```bash
 conda activate predpreygrass  &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
