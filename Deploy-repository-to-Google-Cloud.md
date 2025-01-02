@@ -1,6 +1,6 @@
 https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&invt=AblL8g&project=project-predpreygrass
 
-Press SSH
+**SSH**
 
 ```bash
 sudo apt update && 
@@ -10,7 +10,7 @@ sudo bash miniconda.sh -b -p /usr/local -u &&
 conda create -n predpreygrass python=3.11 -y &&
 sudo conda init
 ```
-Restart shell
+**Restart shell**
 ```bash
 conda activate predpreygrass  &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
@@ -24,7 +24,7 @@ python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.p
 
 **Download output locally**
 
--  Copy the full path and file name which is provided on the screen.
+-  Copy the full path and file name which is provided on-screen.
 
 -  Download file by inserting the full path and file name.
 
