@@ -21,6 +21,11 @@ pip install tensorboard==2.18.0 &&
 pip install stable-baselines3[extra]==2.4.0 &&
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
 ```
+-  Copy the full path and file name which is provided on the screen.
+
+-  Download file by inserting the full path and file name.
+
+-  Choose a local path.
 
 
 
