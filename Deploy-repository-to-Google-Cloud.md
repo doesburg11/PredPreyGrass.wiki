@@ -21,6 +21,9 @@ pip install tensorboard==2.18.0 &&
 pip install stable-baselines3[extra]==2.4.0 &&
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
 ```
+
+**Download output locally**
+
 -  Copy the full path and file name which is provided on the screen.
 
 -  Download file by inserting the full path and file name.
@@ -29,13 +32,15 @@ python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.p
 
 
 
+
+============================================
 ssh <username>@<external-ip>
 
 petervandoesburg11@34.141.247.47
 
 gcloud compute ssh instance-predpreygrass-32-cores --zone europe-west4-a
 
-**Download output locally**
+
 
 give file name with full root:
 
