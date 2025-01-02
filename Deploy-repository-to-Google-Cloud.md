@@ -3,7 +3,8 @@ https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&inv
 press SSH
 
 ```bash
-sudo apt update && sudo apt upgrade -y &&
+sudo apt update && 
+sudo apt upgrade -y &&
 sudo apt install -y git python3 python3-pip &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
 cd PredPreyGrass &&
