@@ -9,6 +9,7 @@ wget -O miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux
 sudo bash miniconda.sh -b -p /usr/local -u &&
 conda create -n predpreygrass python=3.11 &&
 conda init &&
+exec $SHELL &&
 conda activate predpreygrass  &&
 git clone https://github.com/doesburg11/PredPreyGrass.git &&
 cd PredPreyGrass &&
