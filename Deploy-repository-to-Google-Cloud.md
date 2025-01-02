@@ -8,19 +8,6 @@ sudo apt update && sudo apt upgrade -y
 ```bash
 sudo apt install -y git python3 python3-pip
 ```
-
-
-```bash
-wget -O miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh # > /dev/null 2>&1
-bash miniconda.sh -b -p /usr/local -u # > /dev/null 2>&1
-```
-```bash
-conda create -n predpreygrass python=3.11
-```
-```bash
-conda activate predpreygrass
-```
-
 ```bash
 git clone https://github.com/doesburg11/PredPreyGrass.git
 ```
@@ -40,14 +27,11 @@ pip install tensorboard==2.18.0
 pip install stable-baselines3[extra]==2.4.0
 ```
 ```bash
-conda install -y -c conda-forge gcc=12.1.0
-```
-```bash
-python predpreygrass/single_objective/eval/evaluate_random_policy.py
-```
-```bash
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
 ```
+
+
+
 ssh <username>@<external-ip>
 
 petervandoesburg11@34.141.247.47
