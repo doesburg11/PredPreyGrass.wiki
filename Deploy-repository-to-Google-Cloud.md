@@ -5,7 +5,6 @@ press SSH
 ```bash
 sudo apt update && 
 sudo apt upgrade -y &&
-# sudo apt install -y git python3 python3-pip &&
 wget -O miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh &&
 bash miniconda.sh -b -p /usr/local -u &&
 conda create -n predpreygrass python=3.11 &&
