@@ -3,30 +3,14 @@ https://console.cloud.google.com/compute/instances?onCreate=true&hl=nl&inv=1&inv
 press SSH
 
 ```bash
-sudo apt update && sudo apt upgrade -y
-```
-```bash
-sudo apt install -y git python3 python3-pip
-```
-```bash
-git clone https://github.com/doesburg11/PredPreyGrass.git
-```
-```bash
-cd PredPreyGrass
-```
-```bash
-pip install -e .
-```
-```bash
-pip install supersuit==3.9.3 
-```
-```bash
-pip install tensorboard==2.18.0 
-```
-```bash
-pip install stable-baselines3[extra]==2.4.0
-```
-```bash
+sudo apt update && sudo apt upgrade -y &&
+sudo apt install -y git python3 python3-pip &&
+git clone https://github.com/doesburg11/PredPreyGrass.git &&
+cd PredPreyGrass &&
+pip install -e . &&
+pip install supersuit==3.9.3 &&
+pip install tensorboard==2.18.0 &&
+pip install stable-baselines3[extra]==2.4.0 &&
 python predpreygrass/single_objective/train/train_ppo_parallel_wrapped_aec_env.py
 ```
 
